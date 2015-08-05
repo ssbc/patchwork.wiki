@@ -1,22 +1,8 @@
 Patchwork is a sharer and browser for the Secure Scuttlebutt mesh network.
 
-This document serves as a toplevel guide for development.
+This document is a planfile for future development.
 
-## Todo - Overview
-
- - Tabs / Windowing
- - Location "Regime"
- - Context-menu "Regime"
- - Application Bundles
- - Application APIs
- - Application Permissions & Security
- - Search
- - Bitcoin Integration
-
-## Tabs / Windowing
-
-Should be able to navigate in tabs/windows as comfortably as on Web browsers.
-Until it's decided how this will be presented, I'll refer to them as windows, but it may be a tab scheme.
+## Windowing (Tabs)
 
 Requirements:
 
