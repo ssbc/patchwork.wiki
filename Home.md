@@ -10,7 +10,7 @@ Requirements:
  - Hotkeys and UI elements to create new windows
  - Gestures on links to open in a new window
 
-## Location "Regime"
+## Location (IDs)
 
 All browsable locations should possess a global ID which can be copy-pasted for sharing.
 
@@ -18,7 +18,7 @@ Requirements:
 
  - IDs should include enough information for a user in a disjoint network to, within a reasonable amount of time, arrive at the same location.
 
-## Context-menu "Regime"
+## Context-menu
 
 Right-clicking should be context-aware and present good options.
 
