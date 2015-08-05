@@ -56,8 +56,9 @@ Requirements:
 ## Search
 
 Requirements:
- - Discover content not locally-present on the device
- - Sort hits by social signals (stars, flags)
+ - Search content on the device
+ - Provide discovery for content not on the device
+ - Sort by social signals (stars, flags)
 
 ## Bitcoin Integration
 
