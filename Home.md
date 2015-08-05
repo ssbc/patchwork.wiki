@@ -25,10 +25,11 @@ Right-clicking should be context-aware and present good options.
 Requirements:
 
  - Should work on Webviews
- - Copy/paste selected text
- - Copy/paste hovered links
- - Save as... hovered content
- - Devtools link
+ - "Copy/paste" selected text
+ - "Copy/paste" hovered embeds/links
+ - "Save as..." hovered pages/embeds/links
+ - "Open in new window" hovered pages/embeds/links
+ - "Devtools"
 
 ## Application Bundles
 
