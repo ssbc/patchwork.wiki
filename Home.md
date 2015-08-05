@@ -56,6 +56,7 @@ Requirements:
 ## Search
 
 Requirements:
+ - Integrate into chrome
  - Search content on the device
  - Provide discovery for content not on the device
  - Sort by social signals (stars, flags)
