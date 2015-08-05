@@ -1,6 +1,6 @@
 Patchwork is a sharer and browser for the Secure Scuttlebutt mesh network.
 
-This document is a planfile for future development.
+This document is a planfile for current/future development.
 
 ## Windowing (Tabs)
 
