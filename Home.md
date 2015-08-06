@@ -16,7 +16,7 @@ All browsable locations should possess a global ID which can be copy-pasted for 
 
 Requirements:
 
- - IDs should include enough information for a user in a disjoint network to, within a reasonable amount of time, arrive at the same location.
+ - IDs should include enough information for any user to retrieve the data in a timely fashion.
 
 ## Context-menu
 
