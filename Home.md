@@ -18,6 +18,14 @@ Requirements:
 
  - IDs should include enough information for any user to retrieve the data in a timely fashion.
 
+## Keyboard Shortcuts
+
+Requirements:
+
+ - Add keyboard shortcuts for all common actions
+ - User-configurable
+ - Keymapping configs should be shareable as a file
+
 ## Context-menu
 
 Right-clicking should be context-aware and present good options.
