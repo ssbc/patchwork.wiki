@@ -26,14 +26,6 @@ Requirements:
  - User-configurable
  - Keymapping configs should be shareable as a file
 
-## Detailed Error Modals
-
-Requirements:
-
- - Clear error messages
- - Expandable stack trace (click a button to show, collapsed by default)
- - A link out to one (or more) help resources. (Might be a good idea to create identifiers for each error condition, and for this link to point to a forum that searchers for that identifier.)
-
 ## Context-menu
 
 Right-clicking should be context-aware and present good options.
